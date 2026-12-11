@@ -1,0 +1,23 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor temporary files
+*.swp
+*.swo
+*.tmp
+*.bak
+*~
+.vscode/*
+!.vscode/extensions.json
+
+# Dependencies and build output (if added later)
+node_modules/
+dist/
+build/
