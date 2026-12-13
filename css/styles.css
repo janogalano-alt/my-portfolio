@@ -429,6 +429,14 @@ a.social-link:hover {
   background: rgba(215, 224, 236, 0.1);
 }
 
+.social-youtube {
+  color: #ff4b4b;
+}
+
+.social-youtube:hover {
+  background: rgba(255, 75, 75, 0.1);
+}
+
 .hero-visual {
   position: relative;
   display: grid;
@@ -1298,14 +1306,19 @@ a.social-link:hover {
 
 .contact-socials svg,
 .footer-social svg {
-  width: 13px;
-  height: 13px;
+  width: 20px;
+  height: 20px;
   fill: currentColor;
 }
 
 .contact-socials .contact-telegram,
 .footer-social .contact-telegram {
   color: #36aee2;
+}
+
+.contact-socials .youtube-placeholder,
+.footer-social .youtube-placeholder {
+  color: #ff4b4b;
 }
 
 .github-placeholder {

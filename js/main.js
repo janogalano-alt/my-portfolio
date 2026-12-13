@@ -25,9 +25,10 @@
     const card = document.createElement("article");
     card.className = "project-card";
 
-    const visual = document.createElement("div");
-    visual.className = "project-visual";
+    let visual;
     if (project.image) {
+      visual = document.createElement("div");
+      visual.className = "project-visual";
       const image = document.createElement("img");
       image.src = project.image;
       image.alt = `${project.title} project preview`;
@@ -37,6 +38,8 @@
       }, { once: true });
       visual.append(image);
     } else {
+      visual = document.createElement("div");
+      visual.className = "project-visual";
       visual.append(makeProjectPlaceholder(project, index));
     }
 
@@ -227,7 +230,7 @@
   const typedTitle = document.querySelector("#typed-title");
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (typedTitle && !reducedMotion) {
-    const titles = ["Frontend Developer", "Software Developer", "Programmer", "Computer Science Student"];
+    const titles = ["Welcome To My Portfolio", "My Name Is JG", "Ambo University", "Contact Me"];
     let titleIndex = 0;
     let characterIndex = titles[0].length;
     let deleting = false;
