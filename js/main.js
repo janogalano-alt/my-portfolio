@@ -287,7 +287,16 @@
       event.preventDefault();
       formFeedback.textContent = "";
       if (!contactForm.reportValidity()) return;
-      formFeedback.textContent = "The form is not connected yet, so your message was not sent.";
+      const fields = new FormData(contactForm);
+      const subject = String(fields.get("subject") || "Portfolio contact");
+      const body = [
+        `Name: ${fields.get("name")}`,
+        `Email: ${fields.get("email")}`,
+        "",
+        String(fields.get("message") || "")
+      ].join("\n");
+      window.location.href = `mailto:janogalano@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      formFeedback.textContent = "Your email app should open with the message ready to send.";
     });
   }
 })();
